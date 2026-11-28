@@ -6,3 +6,6 @@ This repo is a website created as part of The Odin Project's *Foundations* curri
 - Website creation and structure
 - Basic HTML tags such as headings, strong & emphasis, links, and images.
 - Git version control with cloning, commits, commit messages, staging, and pushing.
+
+# Live Link
+-> https://fangzv.github.io/odin-recipes/index.html
